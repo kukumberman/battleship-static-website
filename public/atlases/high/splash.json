@@ -1,0 +1,63 @@
+{
+  "frames": {
+    "logo_hasbro": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 493,
+        "h": 539
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 493,
+        "h": 539
+      },
+      "sourceSize": {
+        "w": 493,
+        "h": 539
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_coolgames": {
+      "frame": {
+        "x": 505,
+        "y": 4,
+        "w": 469,
+        "h": 324
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 469,
+        "h": 324
+      },
+      "sourceSize": {
+        "w": 469,
+        "h": 324
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "splash.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 978,
+      "h": 547
+    },
+    "scale": 0.5055292259083728
+  }
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkbattleship_netflix=self.webpackChunkbattleship_netflix||[]).push([[873],{7873:(e,t,s)=>{s.r(t),s.d(t,{InAppReviewWeb:()=>i});var n=s(6546);class i extends n.E_{async requestReview(){throw this.unimplemented("Not implemented on web.")}}}}]);

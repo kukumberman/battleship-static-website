@@ -1,0 +1,39 @@
+{
+  "frames": {
+    "ngp_splash_portrait": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 959,
+        "h": 1279
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 959,
+        "h": 1279
+      },
+      "sourceSize": {
+        "w": 959,
+        "h": 1279
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "netflix.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 967,
+      "h": 1287
+    },
+    "scale": 0.5055292259083728
+  }
+}

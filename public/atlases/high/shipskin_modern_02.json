@@ -1,0 +1,255 @@
+{
+  "frames": {
+    "bs_ship_carrier_modern_horizontal_02": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 518,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 518,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 518,
+        "h": 222
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_battleship_modern_horizontal_02": {
+      "frame": {
+        "x": 530,
+        "y": 4,
+        "w": 444,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 444,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 444,
+        "h": 222
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_submarine_modern_horizontal_02": {
+      "frame": {
+        "x": 982,
+        "y": 4,
+        "w": 370,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 370,
+        "h": 223
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 223
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_cruiser_modern_horizontal_02": {
+      "frame": {
+        "x": 1360,
+        "y": 4,
+        "w": 370,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 370,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 222
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_destroyer_modern_horizontal_02": {
+      "frame": {
+        "x": 1738,
+        "y": 4,
+        "w": 296,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 296,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 296,
+        "h": 222
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_carrier_modern_vertical_02": {
+      "frame": {
+        "x": 1360,
+        "y": 234,
+        "w": 222,
+        "h": 518
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 518
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 518
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_battleship_modern_vertical_02": {
+      "frame": {
+        "x": 1590,
+        "y": 234,
+        "w": 222,
+        "h": 444
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 444
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 444
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_cruiser_modern_vertical_02": {
+      "frame": {
+        "x": 1820,
+        "y": 234,
+        "w": 222,
+        "h": 370
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 370
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 370
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_submarine_modern_vertical_02": {
+      "frame": {
+        "x": 1820,
+        "y": 612,
+        "w": 222,
+        "h": 370
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 370
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 370
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_destroyer_modern_vertical_02": {
+      "frame": {
+        "x": 1590,
+        "y": 686,
+        "w": 222,
+        "h": 296
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 296
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 296
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "shipskin_modern_02.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2046,
+      "h": 986
+    },
+    "scale": 1
+  }
+}

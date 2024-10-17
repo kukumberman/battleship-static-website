@@ -1,0 +1,1396 @@
+{
+  "skeleton": {
+    "hash": "B1p0RYIQQG4lU1pQrr2GjkHP6ws",
+    "spine": "3.8.99",
+    "x": -256.25,
+    "y": -210.42,
+    "width": 523.98,
+    "height": 473.4
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "trophy_intro",
+      "parent": "root"
+    },
+    {
+      "name": "flash_trophy",
+      "parent": "trophy_intro"
+    },
+    {
+      "name": "txt_trophy",
+      "parent": "trophy_intro"
+    },
+    {
+      "name": "sparkles",
+      "parent": "trophy_intro",
+      "y": 53
+    },
+    {
+      "name": "fx_sparkle",
+      "parent": "sparkles",
+      "x": -140.68,
+      "y": 144.98
+    },
+    {
+      "name": "leagues_trophy",
+      "parent": "trophy_intro"
+    },
+    {
+      "name": "trophy_ui",
+      "parent": "root"
+    },
+    {
+      "name": "small_trophy",
+      "parent": "trophy_ui"
+    },
+    {
+      "name": "fx_sparkle2",
+      "parent": "sparkles",
+      "x": 93.58,
+      "y": 89.08
+    },
+    {
+      "name": "fx_sparkle3",
+      "parent": "sparkles",
+      "x": -98.08,
+      "y": -17.4
+    },
+    {
+      "name": "fx_sparkle4",
+      "parent": "sparkles",
+      "x": 11.06,
+      "y": 57.13
+    },
+    {
+      "name": "fx_sparkle5",
+      "parent": "sparkles",
+      "x": 74.95,
+      "y": -83.95
+    },
+    {
+      "name": "fx_sparkle6",
+      "parent": "sparkles",
+      "x": -82.11,
+      "y": 81.09
+    },
+    {
+      "name": "fx_sparkle7",
+      "parent": "sparkles",
+      "x": -55.49,
+      "y": -198.42
+    },
+    {
+      "name": "fx_sparkle8",
+      "parent": "sparkles",
+      "x": 202.72,
+      "y": 107.71
+    },
+    {
+      "name": "fx_sparkle9",
+      "parent": "sparkles",
+      "x": -191.25,
+      "y": 83.75
+    },
+    {
+      "name": "fx_sparkle10",
+      "parent": "sparkles",
+      "x": -4.91,
+      "y": 136.99
+    },
+    {
+      "name": "flash_trophy_ui",
+      "parent": "trophy_ui",
+      "y": -10
+    }
+  ],
+  "slots": [
+    {
+      "name": "flash_trophy",
+      "bone": "flash_trophy",
+      "attachment": "fx_flash_01"
+    },
+    {
+      "name": "flash_trophy_ui",
+      "bone": "flash_trophy_ui",
+      "attachment": "fx_flash_01"
+    },
+    {
+      "name": "small_trophy",
+      "bone": "small_trophy",
+      "attachment": "icon_trophy"
+    },
+    {
+      "name": "leagues_trophy",
+      "bone": "leagues_trophy",
+      "attachment": "icon_trophy_big"
+    },
+    {
+      "name": "fx_sparkle",
+      "bone": "fx_sparkle",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle2",
+      "bone": "fx_sparkle2",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle3",
+      "bone": "fx_sparkle3",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle4",
+      "bone": "fx_sparkle4",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle5",
+      "bone": "fx_sparkle5",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle6",
+      "bone": "fx_sparkle6",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle7",
+      "bone": "fx_sparkle7",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle8",
+      "bone": "fx_sparkle8",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle9",
+      "bone": "fx_sparkle9",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "fx_sparkle10",
+      "bone": "fx_sparkle10",
+      "attachment": "fx_sparkle"
+    },
+    {
+      "name": "txt_trophy",
+      "bone": "txt_trophy",
+      "attachment": "temp_txt_200"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "flash_trophy": {
+          "fx_flash_01": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_02": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_03": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_04": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_05": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_06": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_07": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_08": {
+            "width": 378,
+            "height": 378
+          }
+        },
+        "flash_trophy_ui": {
+          "fx_flash_01": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_02": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_03": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_04": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_05": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_06": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_07": {
+            "width": 378,
+            "height": 378
+          },
+          "fx_flash_08": {
+            "width": 378,
+            "height": 378
+          }
+        },
+        "fx_sparkle": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle2": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle3": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle4": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle5": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle6": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle7": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle8": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle9": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "fx_sparkle10": {
+          "fx_sparkle": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "leagues_trophy": {
+          "icon_trophy_big": {
+            "width": 420,
+            "height": 374
+          }
+        },
+        "small_trophy": {
+          "icon_trophy": {
+            "width": 200,
+            "height": 178
+          }
+        },
+        "txt_trophy": {
+          "temp_txt_200": {
+            "x": 0.5,
+            "width": 333,
+            "height": 108
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "trophy_intro": {
+      "slots": {
+        "flash_trophy": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.1,
+              "name": "fx_flash_01"
+            },
+            {
+              "time": 0.1667,
+              "name": "fx_flash_02"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_flash_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_flash_04"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_flash_05"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_flash_06"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_flash_07"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_flash_08"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        },
+        "flash_trophy_ui": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "small_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "txt_trophy": {
+          "color": [
+            {
+              "time": 1.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.2333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "flash_trophy": {
+          "translate": [
+            {
+              "y": 40.61
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.678,
+              "y": 2.678
+            }
+          ]
+        },
+        "txt_trophy": {
+          "translate": [
+            {
+              "y": -73.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "leagues_trophy": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.2667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8
+            },
+            {
+              "time": 1.9667,
+              "x": 1.346,
+              "y": 1.346
+            }
+          ]
+        },
+        "fx_sparkle": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.4,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.7333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle2": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.8333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle3": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.6,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.9333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle4": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.7,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.0333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle5": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.8333,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.1667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle6": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.2333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle7": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9667,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.3,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle8": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.2333,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.5667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle9": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.4,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.7333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle10": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.5667,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.9,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "small_trophy": {
+          "translate": [
+            {
+              "y": -30.46
+            }
+          ],
+          "scale": [
+            {
+              "time": 2.2
+            },
+            {
+              "time": 2.2667,
+              "x": 1.534,
+              "y": 1.534
+            },
+            {
+              "time": 2.3333
+            }
+          ]
+        },
+        "flash_trophy_ui": {
+          "translate": [
+            {
+              "x": -266.26,
+              "y": -374.62
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.508,
+              "y": 1.508
+            }
+          ]
+        }
+      }
+    },
+    "trophy_ui_idle": {
+      "slots": {
+        "flash_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_trophy_ui": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle7": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle8": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle9": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle10": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "leagues_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "txt_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "txt_trophy": {
+          "translate": [
+            {
+              "y": -73.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle2": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle3": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle4": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle5": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle6": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle7": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle8": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle9": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle10": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "small_trophy": {
+          "translate": [
+            {
+              "y": -30.46
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "flash_trophy_ui": {
+          "scale": [
+            {
+              "x": 1.508,
+              "y": 1.508
+            }
+          ]
+        }
+      }
+    },
+    "trophy_ui_impact": {
+      "slots": {
+        "flash_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_trophy_ui": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "fx_flash_01"
+            },
+            {
+              "time": 0.1,
+              "name": "fx_flash_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_flash_03"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_flash_04"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_flash_05"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_flash_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_flash_07"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_flash_08"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle7": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle8": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle9": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_sparkle10": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "leagues_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "txt_trophy": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "txt_trophy": {
+          "translate": [
+            {
+              "y": -73.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.4,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.7333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle2": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.8333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle3": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.6,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.9333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle4": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.7,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.0333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle5": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.8333,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.1667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle6": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.2333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle7": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9667,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.3,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle8": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.2333,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.5667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle9": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.4,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.7333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_sparkle10": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.5667,
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 1.9,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "small_trophy": {
+          "translate": [
+            {
+              "y": -30.46
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.0667,
+              "x": 1.534,
+              "y": 1.534
+            },
+            {
+              "time": 0.1333
+            }
+          ]
+        },
+        "flash_trophy_ui": {
+          "scale": [
+            {
+              "x": 1.508,
+              "y": 1.508
+            }
+          ]
+        }
+      }
+    }
+  }
+}

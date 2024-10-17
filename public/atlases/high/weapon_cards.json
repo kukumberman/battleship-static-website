@@ -1,0 +1,495 @@
+{
+  "frames": {
+    "icon_weapon_airstrike": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_armageddon": {
+      "frame": {
+        "x": 4,
+        "y": 216,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_bomb": {
+      "frame": {
+        "x": 4,
+        "y": 428,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_drone": {
+      "frame": {
+        "x": 4,
+        "y": 640,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_helicopter": {
+      "frame": {
+        "x": 4,
+        "y": 852,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_rocket_fire": {
+      "frame": {
+        "x": 4,
+        "y": 1064,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_rocket_fire_xl": {
+      "frame": {
+        "x": 4,
+        "y": 1276,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_scatter": {
+      "frame": {
+        "x": 4,
+        "y": 1488,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_torpedo": {
+      "frame": {
+        "x": 4,
+        "y": 1700,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_trio": {
+      "frame": {
+        "x": 172,
+        "y": 4,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_airstrike_small": {
+      "frame": {
+        "x": 340,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_armageddon_small": {
+      "frame": {
+        "x": 460,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_bomb_small": {
+      "frame": {
+        "x": 580,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_drone_small": {
+      "frame": {
+        "x": 700,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_helicopter_small": {
+      "frame": {
+        "x": 820,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_rocket_fire_small": {
+      "frame": {
+        "x": 940,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_rocket_fire_xl_small": {
+      "frame": {
+        "x": 1060,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_scatter_small": {
+      "frame": {
+        "x": 1180,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_torpedo_small": {
+      "frame": {
+        "x": 1300,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_trio_small": {
+      "frame": {
+        "x": 1420,
+        "y": 4,
+        "w": 112,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "weapon_cards.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1536,
+      "h": 1908
+    },
+    "scale": 0.5055292259083728
+  }
+}

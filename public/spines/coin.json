@@ -1,0 +1,571 @@
+{
+  "skeleton": {
+    "hash": "dDTzxUQ8JiUumTFt0DR5/1XcLQo",
+    "spine": "3.8.99",
+    "x": 1139.14,
+    "y": 482.38,
+    "width": 166,
+    "height": 166
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "coin",
+      "parent": "root",
+      "x": 1222.14,
+      "y": 565.38
+    }
+  ],
+  "slots": [
+    {
+      "name": "coin",
+      "bone": "coin",
+      "attachment": "fx_coin_rotating_01"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "coin": {
+          "fx_coin_rotating_01": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_02": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_03": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_04": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_05": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_06": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_07": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_08": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_09": {
+            "width": 166,
+            "height": 166
+          },
+          "fx_coin_rotating_10": {
+            "width": 166,
+            "height": 166
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "coin_appear_01": {},
+    "coin_appear_02": {},
+    "coin_appear_03": {},
+    "coin_appear_04": {},
+    "coin_appear_05": {},
+    "coin_appear_06": {},
+    "coin_appear_07": {},
+    "coin_impact": {}
+  },
+  "animations": {
+    "coin_intro": {
+      "slots": {
+        "coin": {
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 0.7667,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 0.8333,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.9,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.9667,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 1,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 1.0333,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 1.0667,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 1.1,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 1.1333,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 1.1667,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 1.2,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 1.2333,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 1.2667,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 1.3,
+              "name": "fx_coin_rotating_06"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "coin": {
+          "translate": [
+            {
+              "x": -1221.41,
+              "y": -555.19
+            },
+            {
+              "time": 0.0667,
+              "x": -1221.41,
+              "y": -381.13
+            },
+            {
+              "time": 0.1667,
+              "x": -1221.41,
+              "y": -564.79
+            },
+            {
+              "time": 0.3667,
+              "x": -1221.41,
+              "y": -483.16,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": -1221.41,
+              "y": -483.16
+            },
+            {
+              "time": 1.3,
+              "x": -1221.41,
+              "y": -579.19
+            }
+          ],
+          "scale": [
+            {
+              "y": 0
+            },
+            {
+              "time": 0.0667,
+              "y": 1.2
+            },
+            {
+              "time": 0.3667
+            }
+          ]
+        }
+      }
+    },
+    "coin_intro_with_events": {
+      "slots": {
+        "coin": {
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 0.7667,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 0.8333,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.9,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.9667,
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 1,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 1.0333,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 1.0667,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 1.1,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 1.1333,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 1.1667,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 1.2,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 1.2333,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 1.2667,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 1.3,
+              "name": "fx_coin_rotating_06"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "coin": {
+          "translate": [
+            {
+              "x": -1221.41,
+              "y": -555.19
+            },
+            {
+              "time": 0.0667,
+              "x": -1221.41,
+              "y": -381.13
+            },
+            {
+              "time": 0.1667,
+              "x": -1221.41,
+              "y": -564.79
+            },
+            {
+              "time": 0.3667,
+              "x": -1221.41,
+              "y": -483.16,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": -1221.41,
+              "y": -483.16
+            },
+            {
+              "time": 1.3,
+              "x": -1221.41,
+              "y": -579.19
+            }
+          ],
+          "scale": [
+            {
+              "y": 0
+            },
+            {
+              "time": 0.0667,
+              "y": 1.2
+            },
+            {
+              "time": 0.3667
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "coin_appear_01"
+        },
+        {
+          "time": 0.0667,
+          "name": "coin_appear_02"
+        },
+        {
+          "time": 0.1,
+          "name": "coin_appear_03"
+        },
+        {
+          "time": 0.1333,
+          "name": "coin_appear_05"
+        },
+        {
+          "time": 0.2,
+          "name": "coin_appear_04"
+        },
+        {
+          "time": 0.2333,
+          "name": "coin_appear_06"
+        },
+        {
+          "time": 0.3,
+          "name": "coin_appear_07"
+        }
+      ]
+    },
+    "coin_spinning": {
+      "slots": {
+        "coin": {
+          "attachment": [
+            {
+              "name": "fx_coin_rotating_06"
+            },
+            {
+              "time": 0.0333,
+              "name": "fx_coin_rotating_07"
+            },
+            {
+              "time": 0.0667,
+              "name": "fx_coin_rotating_08"
+            },
+            {
+              "time": 0.1,
+              "name": "fx_coin_rotating_09"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_coin_rotating_10"
+            },
+            {
+              "time": 0.1667,
+              "name": "fx_coin_rotating_01"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_coin_rotating_02"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_coin_rotating_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_coin_rotating_04"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_coin_rotating_05"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_coin_rotating_06"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "coin": {
+          "translate": [
+            {
+              "x": -1222.14,
+              "y": -565.38
+            }
+          ]
+        }
+      }
+    }
+  }
+}

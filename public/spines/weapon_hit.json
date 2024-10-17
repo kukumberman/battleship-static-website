@@ -1,0 +1,5137 @@
+{
+  "skeleton": {
+    "hash": "9L7fwoT1HNqEHI35/pCVb2XYLis",
+    "spine": "3.8.99",
+    "x": -107,
+    "y": -107,
+    "width": 214,
+    "height": 1773.52
+  },
+  "bones": [
+    {
+      "name": "weapon_hit"
+    },
+    {
+      "name": "tiles",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "pulse",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "pulse_01",
+      "parent": "pulse"
+    },
+    {
+      "name": "pulse_02",
+      "parent": "pulse"
+    },
+    {
+      "name": "tile_01",
+      "parent": "tiles",
+      "x": -70,
+      "y": 70
+    },
+    {
+      "name": "tile_02",
+      "parent": "tiles",
+      "y": 70
+    },
+    {
+      "name": "tile_03",
+      "parent": "tiles",
+      "x": 70,
+      "y": 70
+    },
+    {
+      "name": "tile_04",
+      "parent": "tiles",
+      "x": 70
+    },
+    {
+      "name": "tile_05",
+      "parent": "tiles",
+      "x": 70,
+      "y": -70
+    },
+    {
+      "name": "tile_06",
+      "parent": "tiles",
+      "y": -70
+    },
+    {
+      "name": "tile_07",
+      "parent": "tiles",
+      "x": -70,
+      "y": -70
+    },
+    {
+      "name": "tile_08",
+      "parent": "tiles",
+      "x": -70
+    },
+    {
+      "name": "tile_center",
+      "parent": "tiles"
+    },
+    {
+      "name": "jetplane",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "bomb",
+      "parent": "jetplane"
+    },
+    {
+      "name": "missile",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "explosion",
+      "parent": "missile",
+      "x": -2.5,
+      "y": -3
+    },
+    {
+      "name": "jetplane_explosion",
+      "parent": "jetplane",
+      "scaleX": 0.61,
+      "scaleY": 0.61
+    },
+    {
+      "name": "light",
+      "parent": "jetplane"
+    },
+    {
+      "name": "projectile",
+      "parent": "missile",
+      "length": 321.82,
+      "rotation": 90,
+      "x": -4.65,
+      "y": 1028.65
+    },
+    {
+      "name": "shockwave_ripple",
+      "parent": "missile",
+      "x": -1.65,
+      "y": -6.05
+    },
+    {
+      "name": "flash_white",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "wreckage",
+      "parent": "weapon_hit"
+    },
+    {
+      "name": "fx_flames",
+      "parent": "wreckage",
+      "x": -1.22,
+      "y": 76.21,
+      "scaleX": 1.5,
+      "scaleY": 1.5
+    },
+    {
+      "name": "wreckage_big",
+      "parent": "wreckage",
+      "x": 1.1,
+      "y": -35.26
+    },
+    {
+      "name": "wreckage_big_ripple",
+      "parent": "wreckage",
+      "x": 1.1,
+      "y": -15.81
+    },
+    {
+      "name": "wreckage_small",
+      "parent": "wreckage",
+      "x": 34.56,
+      "y": -27.27
+    },
+    {
+      "name": "wreckage_small_ripple",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    },
+    {
+      "name": "wreckage_big_ripple2",
+      "parent": "wreckage",
+      "x": 1.1,
+      "y": -15.81
+    },
+    {
+      "name": "wreckage_small_ripple2",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    },
+    {
+      "name": "wreckage_small_ripple3",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    },
+    {
+      "name": "wreckage_small_ripple4",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    },
+    {
+      "name": "wreckage_small_ripple5",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    },
+    {
+      "name": "wreckage_small_ripple6",
+      "parent": "wreckage",
+      "x": 35.76,
+      "y": -27.8
+    }
+  ],
+  "slots": [
+    {
+      "name": "wreckage_small_ripple6",
+      "bone": "wreckage_small_ripple6",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_small_ripple5",
+      "bone": "wreckage_small_ripple5",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_big_underwater",
+      "bone": "wreckage_big",
+      "color": "ffffffbd",
+      "attachment": "wreckage_big_underwater"
+    },
+    {
+      "name": "wreckage_big_ripple",
+      "bone": "wreckage_big_ripple",
+      "attachment": "wreckage_big_ripple"
+    },
+    {
+      "name": "wreckage_big_ripple2",
+      "bone": "wreckage_big_ripple2",
+      "attachment": "wreckage_big_ripple"
+    },
+    {
+      "name": "wreckage_big_abovewater",
+      "bone": "wreckage_big",
+      "attachment": "wreckage_big_abovewater"
+    },
+    {
+      "name": "fx_flames",
+      "bone": "fx_flames",
+      "attachment": "fx_flames_12"
+    },
+    {
+      "name": "wreckage_small_underwater",
+      "bone": "wreckage_small",
+      "attachment": "wreckage_small_underwater"
+    },
+    {
+      "name": "wreckage_small_ripple",
+      "bone": "wreckage_small_ripple",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_small_ripple2",
+      "bone": "wreckage_small_ripple2",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_small_ripple3",
+      "bone": "wreckage_small_ripple3",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_small_ripple4",
+      "bone": "wreckage_small_ripple4",
+      "attachment": "wreckage_small_ripple"
+    },
+    {
+      "name": "wreckage_small_abovewater",
+      "bone": "wreckage_small",
+      "attachment": "wreckage_small_abovewater"
+    },
+    {
+      "name": "shockwave_ripple",
+      "bone": "shockwave_ripple",
+      "attachment": "fx_shockwave_ripple"
+    },
+    {
+      "name": "explosion_01",
+      "bone": "explosion",
+      "attachment": "fx_explosion_water_01"
+    },
+    {
+      "name": "explosion_02",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_03",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_04",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_05",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_06",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_07",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_08",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_09",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_10",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_11",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_12",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_13",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_14",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_15",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_16",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_17",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_18",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_19",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_20",
+      "bone": "explosion"
+    },
+    {
+      "name": "explosion_21",
+      "bone": "explosion"
+    },
+    {
+      "name": "projectile",
+      "bone": "projectile",
+      "attachment": "projectile"
+    },
+    {
+      "name": "jetplane_bomb",
+      "bone": "bomb",
+      "attachment": "jetplane_bomb"
+    },
+    {
+      "name": "jetplane_light",
+      "bone": "light",
+      "attachment": "jetplane_light"
+    },
+    {
+      "name": "tile_center",
+      "bone": "tile_center",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_01",
+      "bone": "tile_01",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_02",
+      "bone": "tile_02",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_03",
+      "bone": "tile_03",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_04",
+      "bone": "tile_04",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_05",
+      "bone": "tile_05",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_06",
+      "bone": "tile_06",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_07",
+      "bone": "tile_07",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "tile_08",
+      "bone": "tile_08",
+      "attachment": "field_tile"
+    },
+    {
+      "name": "pulse_01",
+      "bone": "pulse_01",
+      "attachment": "fx_pulse"
+    },
+    {
+      "name": "pulse_02",
+      "bone": "pulse_02",
+      "attachment": "fx_pulse"
+    },
+    {
+      "name": "jetplane_explosion",
+      "bone": "jetplane_explosion",
+      "attachment": "fx_explosion_water_01"
+    },
+    {
+      "name": "flash_white_01",
+      "bone": "flash_white",
+      "attachment": "fx_flash_light"
+    },
+    {
+      "name": "flash_white_02",
+      "bone": "flash_white",
+      "attachment": "fx_flash_light"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "explosion_01": {
+          "fx_explosion_water_01": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_02": {
+          "fx_explosion_water_02": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_03": {
+          "fx_explosion_water_03": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_04": {
+          "fx_explosion_water_04": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_05": {
+          "fx_explosion_water_05": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_06": {
+          "fx_explosion_water_06": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_07": {
+          "fx_explosion_water_07": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_08": {
+          "fx_explosion_water_08": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_09": {
+          "fx_explosion_water_09": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_10": {
+          "fx_explosion_water_10": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_11": {
+          "fx_explosion_water_11": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_12": {
+          "fx_explosion_water_12": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_13": {
+          "fx_explosion_water_13": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_14": {
+          "fx_explosion_water_14": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_15": {
+          "fx_explosion_water_15": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_16": {
+          "fx_explosion_water_16": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_17": {
+          "fx_explosion_water_17": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_18": {
+          "fx_explosion_water_18": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_19": {
+          "fx_explosion_water_19": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_20": {
+          "fx_explosion_water_20": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "explosion_21": {
+          "fx_explosion_water_21": {
+            "y": 144,
+            "width": 181,
+            "height": 338
+          }
+        },
+        "flash_white_01": {
+          "fx_flash_light": {
+            "x": 1.06,
+            "y": -1.06,
+            "width": 75,
+            "height": 75
+          }
+        },
+        "flash_white_02": {
+          "fx_flash_light": {
+            "x": 3.18,
+            "y": 1.06,
+            "width": 75,
+            "height": 75
+          }
+        },
+        "fx_flames": {
+          "fx_flames_01": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_02": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_03": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_04": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_05": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_06": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_07": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_08": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_09": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_10": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_11": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          },
+          "fx_flames_12": {
+            "y": 0.33,
+            "width": 64,
+            "height": 119
+          }
+        },
+        "jetplane_bomb": {
+          "jetplane_bomb": {
+            "width": 15,
+            "height": 32
+          }
+        },
+        "jetplane_explosion": {
+          "fx_explosion_water_01": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_02": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_03": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_04": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_05": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_06": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_07": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_08": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_09": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_10": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_11": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_12": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_13": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_14": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_15": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_16": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_17": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_18": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_19": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_20": {
+            "width": 181,
+            "height": 338
+          },
+          "fx_explosion_water_21": {
+            "width": 181,
+            "height": 338
+          }
+        },
+        "jetplane_light": {
+          "jetplane_light": {
+            "width": 75,
+            "height": 75
+          }
+        },
+        "projectile": {
+          "projectile": {
+            "x": 295.37,
+            "rotation": -90,
+            "width": 22,
+            "height": 685
+          }
+        },
+        "pulse_01": {
+          "fx_pulse": {
+            "width": 214,
+            "height": 214
+          }
+        },
+        "pulse_02": {
+          "fx_pulse": {
+            "width": 214,
+            "height": 214
+          }
+        },
+        "shockwave_ripple": {
+          "fx_shockwave_ripple": {
+            "y": 0.16,
+            "width": 180,
+            "height": 121
+          }
+        },
+        "tile_01": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_02": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_03": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_04": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_05": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_06": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_07": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_08": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "tile_center": {
+          "field_tile": {
+            "width": 74,
+            "height": 74
+          }
+        },
+        "wreckage_big_abovewater": {
+          "wreckage_big_abovewater": {
+            "y": 34.38,
+            "width": 80,
+            "height": 44
+          }
+        },
+        "wreckage_big_underwater": {
+          "wreckage_big_underwater": {
+            "x": 1.15,
+            "y": 14.63,
+            "width": 84,
+            "height": 45
+          }
+        },
+        "wreckage_small_abovewater": {
+          "wreckage_small_abovewater": {
+            "x": 2.27,
+            "y": 6.85,
+            "width": 19,
+            "height": 22
+          }
+        },
+        "wreckage_small_ripple": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_ripple2": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_ripple3": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_ripple4": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_ripple5": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_ripple6": {
+          "wreckage_small_ripple": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 23,
+            "height": 17
+          }
+        },
+        "wreckage_small_underwater": {
+          "wreckage_small_underwater": {
+            "y": 0.5,
+            "width": 24,
+            "height": 35
+          }
+        },
+        "wreckage_big_ripple": {
+          "wreckage_big_ripple": {
+            "y": 0.5,
+            "width": 94,
+            "height": 23
+          }
+        },
+        "wreckage_big_ripple2": {
+          "wreckage_big_ripple": {
+            "y": 0.5,
+            "width": 94,
+            "height": 23
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit_text": {},
+    "on_land": {}
+  },
+  "animations": {
+    "airstrike_hit": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 0.7667,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 0.8333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 0.9,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 0.9667,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 1,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 1.0333,
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "projectile": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "light": {
+          "translate": [
+            {
+              "time": 0.3333,
+              "x": 4.03,
+              "y": 8.06
+            }
+          ]
+        },
+        "bomb": {
+          "translate": [
+            {
+              "y": 138.33
+            },
+            {
+              "time": 0.3,
+              "y": 17.46
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "translate": [
+            {
+              "y": 84.61
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.3333,
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    },
+    "bomb_hit": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.1,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "projectile": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "light": {
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": 4.03,
+              "y": 8.06
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "translate": [
+            {
+              "y": 84.61
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    },
+    "default_hit_opponent": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_02": {
+          "attachment": [
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_03": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        },
+        "explosion_04": {
+          "attachment": [
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_05": {
+          "attachment": [
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        },
+        "explosion_06": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_07": {
+          "attachment": [
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_08": {
+          "attachment": [
+            {
+              "time": 0.7333,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.7667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_09": {
+          "attachment": [
+            {
+              "time": 0.7667,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        },
+        "explosion_10": {
+          "attachment": [
+            {
+              "time": 0.8,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.8667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_11": {
+          "attachment": [
+            {
+              "time": 0.8667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.9,
+              "name": null
+            }
+          ]
+        },
+        "explosion_12": {
+          "attachment": [
+            {
+              "time": 0.9,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 1,
+              "name": null
+            }
+          ]
+        },
+        "explosion_13": {
+          "attachment": [
+            {
+              "time": 1,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 1.0333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_14": {
+          "attachment": [
+            {
+              "time": 1.0333,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 1.0667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_15": {
+          "attachment": [
+            {
+              "time": 1.0667,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 1.1333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_16": {
+          "attachment": [
+            {
+              "time": 1.1333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_17": {
+          "attachment": [
+            {
+              "time": 1.1667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 1.2333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_18": {
+          "attachment": [
+            {
+              "time": 1.2333,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 1.3,
+              "name": null
+            }
+          ]
+        },
+        "explosion_19": {
+          "attachment": [
+            {
+              "time": 1.3,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 1.3333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_20": {
+          "attachment": [
+            {
+              "time": 1.3333,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 1.4,
+              "name": null
+            }
+          ]
+        },
+        "explosion_21": {
+          "attachment": [
+            {
+              "time": 1.4,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 1.4333,
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 1,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 1.0667,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 1.1333,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 1.2,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 1.2667,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 1.3333,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 1.4,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 1.4667,
+              "name": "fx_flames_12"
+            },
+            {
+              "time": 1.5333,
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 1.6,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 1.6667,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 1.7333,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 1.8,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 1.8667,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 1.9333,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 2,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 2.0667,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 2.1333,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 2.2,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 2.2667,
+              "name": "fx_flames_12"
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_shockwave_ripple"
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.4,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.7667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.7667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.1333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "shockwave_ripple": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.7,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "projectile": {
+          "translate": [
+            {},
+            {
+              "time": 0.3333,
+              "y": -1018.58
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333
+            },
+            {
+              "time": 0.4,
+              "x": 0
+            }
+          ]
+        },
+        "missile": {
+          "scale": [
+            {
+              "x": 0.984,
+              "y": 0.984
+            }
+          ]
+        },
+        "wreckage_small": {
+          "translate": [
+            {
+              "y": -26.22,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "y": -26.22,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.9667,
+              "y": 3.19,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3667,
+              "y": -7.13,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.8333,
+              "y": -0.14,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.0667
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333
+            },
+            {
+              "time": 1.5667,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_big": {
+          "translate": [
+            {
+              "y": -26.22,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "y": -26.22,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.9,
+              "y": 3.19,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3,
+              "y": -7.13,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.7667,
+              "y": -0.14,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "scale": [
+            {
+              "y": 1.121,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "y": 1.121
+            },
+            {
+              "time": 1.5,
+              "x": 1.688,
+              "y": 1.852
+            }
+          ]
+        },
+        "fx_flames": {
+          "translate": [
+            {
+              "y": -26.22,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "y": -26.22,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.9,
+              "y": 3.19,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3,
+              "y": -7.13,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.7667,
+              "y": -0.14,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "scale": [
+            {
+              "y": 1.121,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3,
+              "y": 1.121
+            },
+            {
+              "time": 2.1333,
+              "x": 1.688,
+              "y": 1.852
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3667
+            },
+            {
+              "time": 2.2,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "translate": [
+            {
+              "x": -74.36,
+              "y": -6
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            },
+            {
+              "time": 2,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "translate": [
+            {
+              "x": -31.76,
+              "y": -15.6
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            },
+            {
+              "time": 1.8333,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "translate": [
+            {
+              "x": 7.28,
+              "y": 37.69
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333
+            },
+            {
+              "time": 1.7667,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "translate": [
+            {
+              "x": -70.16,
+              "y": 38.4
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333
+            },
+            {
+              "time": 1.7667,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.3333,
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    },
+    "default_hit_opponent_idle": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_flames_12"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 1,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 1.0667,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 1.1333,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 1.2,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 1.2667,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 1.3333,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 1.4,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 1.4667,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 1.5333,
+              "name": "fx_flames_12"
+            },
+            {
+              "time": 1.6,
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 1.6667,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 1.7333,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 1.8,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 1.8667,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 1.9333,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 2,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 2.0667,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 2.1333,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 2.2,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 2.2667,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 2.3333,
+              "name": "fx_flames_12"
+            },
+            {
+              "time": 2.4,
+              "name": "fx_flames_01"
+            },
+            {
+              "time": 2.4667,
+              "name": "fx_flames_02"
+            },
+            {
+              "time": 2.5333,
+              "name": "fx_flames_03"
+            },
+            {
+              "time": 2.6,
+              "name": "fx_flames_04"
+            },
+            {
+              "time": 2.6667,
+              "name": "fx_flames_05"
+            },
+            {
+              "time": 2.7333,
+              "name": "fx_flames_06"
+            },
+            {
+              "time": 2.8,
+              "name": "fx_flames_07"
+            },
+            {
+              "time": 2.8667,
+              "name": "fx_flames_08"
+            },
+            {
+              "time": 2.9333,
+              "name": "fx_flames_09"
+            },
+            {
+              "time": 3,
+              "name": "fx_flames_10"
+            },
+            {
+              "time": 3.0667,
+              "name": "fx_flames_11"
+            },
+            {
+              "time": 3.1333,
+              "name": "fx_flames_12"
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff57",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8333,
+              "color": "ffffff57"
+            },
+            {
+              "time": 3.1333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "wreckage_small": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            },
+            {
+              "time": 1.1667,
+              "y": -2.82
+            },
+            {
+              "time": 2.8333
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            },
+            {
+              "time": 2.5,
+              "x": 1.725,
+              "y": 1.725
+            }
+          ]
+        },
+        "wreckage_big": {
+          "translate": [
+            {},
+            {
+              "time": 1.5,
+              "y": -2.43,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3.1333
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "scale": [
+            {
+              "y": 1.121,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "y": 1.121
+            },
+            {
+              "time": 2.5,
+              "x": 1.688,
+              "y": 1.852
+            }
+          ]
+        },
+        "fx_flames": {
+          "translate": [
+            {},
+            {
+              "time": 1.5,
+              "y": -2.43,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3.1333
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "scale": [
+            {
+              "y": 1.121
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "scale": [
+            {}
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "translate": [
+            {
+              "x": -74.36,
+              "y": -6
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "translate": [
+            {
+              "x": -31.76,
+              "y": -15.6
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "translate": [
+            {
+              "x": 7.28,
+              "y": 37.69
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "translate": [
+            {
+              "x": -70.16,
+              "y": 38.4
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        }
+      }
+    },
+    "default_hit_player": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_02": {
+          "attachment": [
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_03": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        },
+        "explosion_04": {
+          "attachment": [
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_05": {
+          "attachment": [
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        },
+        "explosion_06": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_07": {
+          "attachment": [
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_08": {
+          "attachment": [
+            {
+              "time": 0.7333,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.7667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_09": {
+          "attachment": [
+            {
+              "time": 0.7667,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        },
+        "explosion_10": {
+          "attachment": [
+            {
+              "time": 0.8,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.8667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_11": {
+          "attachment": [
+            {
+              "time": 0.8667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.9,
+              "name": null
+            }
+          ]
+        },
+        "explosion_12": {
+          "attachment": [
+            {
+              "time": 0.9,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 1,
+              "name": null
+            }
+          ]
+        },
+        "explosion_13": {
+          "attachment": [
+            {
+              "time": 1,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 1.0333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_14": {
+          "attachment": [
+            {
+              "time": 1.0333,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 1.0667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_15": {
+          "attachment": [
+            {
+              "time": 1.0667,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 1.1333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_16": {
+          "attachment": [
+            {
+              "time": 1.1333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "explosion_17": {
+          "attachment": [
+            {
+              "time": 1.1667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 1.2333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_18": {
+          "attachment": [
+            {
+              "time": 1.2333,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 1.3,
+              "name": null
+            }
+          ]
+        },
+        "explosion_19": {
+          "attachment": [
+            {
+              "time": 1.3,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 1.3333,
+              "name": null
+            }
+          ]
+        },
+        "explosion_20": {
+          "attachment": [
+            {
+              "time": 1.3333,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 1.4,
+              "name": null
+            }
+          ]
+        },
+        "explosion_21": {
+          "attachment": [
+            {
+              "time": 1.4,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 1.4333,
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_shockwave_ripple"
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "shockwave_ripple": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.7,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "projectile": {
+          "translate": [
+            {},
+            {
+              "time": 0.3333,
+              "y": -1018.58
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333
+            },
+            {
+              "time": 0.4,
+              "x": 0
+            }
+          ]
+        },
+        "missile": {
+          "scale": [
+            {
+              "x": 0.984,
+              "y": 0.984
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.3333,
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    },
+    "radar_hit": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "flash_white_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "projectile": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "pulse_02": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.6667,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff65"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_02": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.8,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_03": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.9333,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_04": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.4,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.0667,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_05": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.2,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_06": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_07": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.8,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_08": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.9333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff3c"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tile_center": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.5,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "jetplane_explosion": {
+          "translate": [
+            {
+              "y": 84.61
+            }
+          ]
+        },
+        "tile_01": {
+          "translate": [
+            {
+              "x": -4,
+              "y": 4
+            }
+          ]
+        },
+        "tile_02": {
+          "translate": [
+            {
+              "y": 4
+            }
+          ]
+        },
+        "tile_03": {
+          "translate": [
+            {
+              "x": 4,
+              "y": 4
+            }
+          ]
+        },
+        "tile_04": {
+          "translate": [
+            {
+              "x": 4
+            }
+          ]
+        },
+        "tile_05": {
+          "translate": [
+            {
+              "x": 4,
+              "y": -4
+            }
+          ]
+        },
+        "tile_06": {
+          "translate": [
+            {
+              "y": -4
+            }
+          ]
+        },
+        "tile_07": {
+          "translate": [
+            {
+              "x": -4,
+              "y": -4
+            }
+          ]
+        },
+        "tile_08": {
+          "translate": [
+            {
+              "x": -4
+            }
+          ]
+        },
+        "pulse_01": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5,
+              "x": 1.8,
+              "y": 1.8
+            },
+            {
+              "time": 0.6667,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "pulse_02": {
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5667,
+              "x": 1.8,
+              "y": 1.8
+            },
+            {
+              "time": 0.7333,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit_text"
+        }
+      ]
+    },
+    "scattershot_hit": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.1,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "projectile": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "light": {
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": 4.03,
+              "y": 8.06
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "translate": [
+            {
+              "y": 84.61
+            }
+          ]
+        },
+        "flash_white": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.0667,
+              "x": 1.6,
+              "y": 1.6
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    },
+    "torpedo_hit": {
+      "slots": {
+        "explosion_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "fx_flames": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_bomb": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "fx_explosion_water_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "fx_explosion_water_02"
+            },
+            {
+              "time": 0.1,
+              "name": "fx_explosion_water_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "fx_explosion_water_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "fx_explosion_water_05"
+            },
+            {
+              "time": 0.2,
+              "name": "fx_explosion_water_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "fx_explosion_water_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "fx_explosion_water_08"
+            },
+            {
+              "time": 0.3,
+              "name": "fx_explosion_water_09"
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_explosion_water_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "fx_explosion_water_11"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_explosion_water_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "fx_explosion_water_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_explosion_water_14"
+            },
+            {
+              "time": 0.5,
+              "name": "fx_explosion_water_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_explosion_water_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "fx_explosion_water_17"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_explosion_water_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "fx_explosion_water_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_explosion_water_20"
+            },
+            {
+              "time": 0.7,
+              "name": "fx_explosion_water_21"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        },
+        "jetplane_light": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "projectile": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "pulse_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "shockwave_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_02": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_03": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_04": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_05": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_06": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_07": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_08": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "tile_center": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_abovewater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple3": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple4": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple5": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_ripple6": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_small_underwater": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "wreckage_big_ripple2": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "light": {
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": 4.03,
+              "y": 8.06
+            }
+          ]
+        },
+        "jetplane_explosion": {
+          "translate": [
+            {
+              "y": 84.61
+            }
+          ]
+        },
+        "flash_white": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1667,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "on_land"
+        },
+        {
+          "time": 0.7,
+          "name": "hit_text"
+        }
+      ]
+    }
+  }
+}

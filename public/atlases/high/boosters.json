@@ -1,0 +1,111 @@
+{
+  "frames": {
+    "icon_booster_league": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 191,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 191,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 191,
+        "h": 190
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_booster_league_inactive": {
+      "frame": {
+        "x": 203,
+        "y": 4,
+        "w": 191,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 191,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 191,
+        "h": 190
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_booster_xp": {
+      "frame": {
+        "x": 402,
+        "y": 4,
+        "w": 191,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 191,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 191,
+        "h": 190
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_booster_xp_inactive": {
+      "frame": {
+        "x": 601,
+        "y": 4,
+        "w": 191,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 191,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 191,
+        "h": 190
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "boosters.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 796,
+      "h": 198
+    },
+    "scale": 0.5055292259083728
+  }
+}

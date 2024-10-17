@@ -1,0 +1,571 @@
+{
+  "skeleton": {
+    "hash": "OJOaJCVbCGGed9rV64qaqn8H5Hk",
+    "spine": "3.8.99",
+    "x": -980,
+    "y": -246.57,
+    "width": 1601,
+    "height": 1659.94
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "fx_fireworks_01",
+      "parent": "root",
+      "x": 290,
+      "y": 1072.37
+    },
+    {
+      "name": "fx_fireworks_particles_01",
+      "parent": "fx_fireworks_01"
+    },
+    {
+      "name": "fx_fireworks_02",
+      "parent": "root",
+      "x": -649,
+      "y": 733.15
+    },
+    {
+      "name": "fx_fireworks_particles_02",
+      "parent": "fx_fireworks_02",
+      "y": -4.57
+    },
+    {
+      "name": "fx_fireworks_03",
+      "parent": "root",
+      "x": -5,
+      "y": 99
+    },
+    {
+      "name": "fx_fireworks_particles_03",
+      "parent": "fx_fireworks_03",
+      "y": -4.57
+    },
+    {
+      "name": "fx_fireworks_04",
+      "parent": "root",
+      "x": 262,
+      "y": 782.68
+    },
+    {
+      "name": "fx_fireworks_particles_04",
+      "parent": "fx_fireworks_04"
+    },
+    {
+      "name": "fx_fireworks_05",
+      "parent": "root",
+      "x": -295,
+      "y": 745
+    },
+    {
+      "name": "fx_fireworks_particles_05",
+      "parent": "fx_fireworks_05"
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_fireworks_particles",
+      "bone": "fx_fireworks_particles_01",
+      "attachment": "fx_fireworks_particles"
+    },
+    {
+      "name": "fx_fireworks_particles_02",
+      "bone": "fx_fireworks_particles_02",
+      "attachment": "fx_fireworks_particles"
+    },
+    {
+      "name": "fx_fireworks_particles_03",
+      "bone": "fx_fireworks_particles_03",
+      "attachment": "fx_fireworks_particles"
+    },
+    {
+      "name": "fx_fireworks_particles_04",
+      "bone": "fx_fireworks_particles_04",
+      "attachment": "fx_fireworks_particles"
+    },
+    {
+      "name": "fx_fireworks_particles_05",
+      "bone": "fx_fireworks_particles_05",
+      "attachment": "fx_fireworks_particles"
+    },
+    {
+      "name": "fx_fireworks_splash_01",
+      "bone": "fx_fireworks_01",
+      "attachment": "fx_fireworks_splash"
+    },
+    {
+      "name": "fx_fireworks_splash_02",
+      "bone": "fx_fireworks_02",
+      "attachment": "fx_fireworks_splash"
+    },
+    {
+      "name": "fx_fireworks_splash_03",
+      "bone": "fx_fireworks_03",
+      "attachment": "fx_fireworks_splash"
+    },
+    {
+      "name": "fx_fireworks_splash_04",
+      "bone": "fx_fireworks_04",
+      "attachment": "fx_fireworks_splash"
+    },
+    {
+      "name": "fx_fireworks_splash_05",
+      "bone": "fx_fireworks_05",
+      "attachment": "fx_fireworks_splash"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_fireworks_particles": {
+          "fx_fireworks_particles": {
+            "width": 662,
+            "height": 682
+          }
+        },
+        "fx_fireworks_particles_02": {
+          "fx_fireworks_particles": {
+            "width": 662,
+            "height": 682
+          }
+        },
+        "fx_fireworks_particles_03": {
+          "fx_fireworks_particles": {
+            "width": 662,
+            "height": 682
+          }
+        },
+        "fx_fireworks_particles_04": {
+          "fx_fireworks_particles": {
+            "width": 662,
+            "height": 682
+          }
+        },
+        "fx_fireworks_particles_05": {
+          "fx_fireworks_particles": {
+            "width": 662,
+            "height": 682
+          }
+        },
+        "fx_fireworks_splash_01": {
+          "fx_fireworks_splash": {
+            "width": 646,
+            "height": 643
+          }
+        },
+        "fx_fireworks_splash_02": {
+          "fx_fireworks_splash": {
+            "y": 0.5,
+            "width": 646,
+            "height": 643
+          }
+        },
+        "fx_fireworks_splash_03": {
+          "fx_fireworks_splash": {
+            "y": 0.5,
+            "width": 646,
+            "height": 643
+          }
+        },
+        "fx_fireworks_splash_04": {
+          "fx_fireworks_splash": {
+            "y": 0.5,
+            "width": 646,
+            "height": 643
+          }
+        },
+        "fx_fireworks_splash_05": {
+          "fx_fireworks_splash": {
+            "width": 646,
+            "height": 643
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "fx_fireworks": {
+      "slots": {
+        "fx_fireworks_particles": {
+          "color": [
+            {
+              "time": 2.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_particles_02": {
+          "color": [
+            {
+              "time": 2.6,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_particles_03": {
+          "color": [
+            {
+              "time": 1.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.9333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_particles_04": {
+          "color": [
+            {
+              "time": 3.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 4.0667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_particles_05": {
+          "color": [
+            {
+              "time": 5.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.7667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_splash_01": {
+          "color": [
+            {
+              "time": 0.9,
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.7,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_splash_02": {
+          "color": [
+            {
+              "time": 1.3,
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_splash_03": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_splash_04": {
+          "color": [
+            {
+              "time": 2.5667,
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_fireworks_splash_05": {
+          "color": [
+            {
+              "time": 4.2667,
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 5.0667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "fx_fireworks_01": {
+          "translate": [
+            {
+              "y": -142.37
+            },
+            {
+              "time": 0.6667,
+              "y": -141.08,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.7333,
+              "y": -222.47
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.7667,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.7333,
+              "x": 1.449,
+              "y": 1.449
+            }
+          ]
+        },
+        "fx_fireworks_particles_01": {
+          "scale": [
+            {
+              "time": 1.3333
+            },
+            {
+              "time": 2.2,
+              "x": 1.353,
+              "y": 1.353
+            }
+          ]
+        },
+        "fx_fireworks_02": {
+          "translate": [
+            {
+              "y": -141.08,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1,
+              "y": -141.08,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.1667,
+              "y": -222.47
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1,
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.2,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.1667,
+              "x": 1.449,
+              "y": 1.449
+            }
+          ]
+        },
+        "fx_fireworks_particles_02": {
+          "scale": [
+            {
+              "time": 1.7667
+            },
+            {
+              "time": 2.6,
+              "x": 1.353,
+              "y": 1.353
+            }
+          ]
+        },
+        "fx_fireworks_03": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.0333,
+              "x": 1.449,
+              "y": 1.449
+            }
+          ]
+        },
+        "fx_fireworks_particles_03": {
+          "scale": [
+            {
+              "time": 0.9
+            },
+            {
+              "time": 1.7333,
+              "x": 1.353,
+              "y": 1.353
+            }
+          ]
+        },
+        "fx_fireworks_04": {
+          "translate": [
+            {
+              "time": 2.3667,
+              "y": -280.4,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3.4,
+              "y": -373.28
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3667,
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.4333,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3.4,
+              "x": 1.449,
+              "y": 1.449
+            }
+          ]
+        },
+        "fx_fireworks_particles_04": {
+          "scale": [
+            {
+              "time": 3.0333
+            },
+            {
+              "time": 3.8667,
+              "x": 1.353,
+              "y": 1.353
+            }
+          ]
+        },
+        "fx_fireworks_05": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 4.0333,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 5.1,
+              "y": -29.62
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.0333,
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 4.1333,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 5.1,
+              "x": 1.449,
+              "y": 1.449
+            }
+          ]
+        },
+        "fx_fireworks_particles_05": {
+          "scale": [
+            {
+              "time": 4.7
+            },
+            {
+              "time": 5.5667,
+              "x": 1.353,
+              "y": 1.353
+            }
+          ]
+        }
+      }
+    }
+  }
+}

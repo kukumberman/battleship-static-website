@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "tropical_island_side_03": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 70,
+        "h": 435
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 435
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 435
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "tropical_island_side_01": {
+      "frame": {
+        "x": 4,
+        "y": 447,
+        "w": 68,
+        "h": 378
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 68,
+        "h": 378
+      },
+      "sourceSize": {
+        "w": 68,
+        "h": 378
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "tropical_island_side_02": {
+      "frame": {
+        "x": 4,
+        "y": 833,
+        "w": 77,
+        "h": 339
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 77,
+        "h": 339
+      },
+      "sourceSize": {
+        "w": 77,
+        "h": 339
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "league_tropical.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 85,
+      "h": 1176
+    },
+    "scale": 0.5055292259083728
+  }
+}

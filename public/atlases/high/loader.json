@@ -1,0 +1,375 @@
+{
+  "frames": {
+    "bg_loader": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 1280,
+        "h": 1280
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 1280
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 1280
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_chn": {
+      "frame": {
+        "x": 1292,
+        "y": 4,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_loadingindicator_on": {
+      "frame": {
+        "x": 1869,
+        "y": 4,
+        "w": 62,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 61
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_loadingindicator_off": {
+      "frame": {
+        "x": 1939,
+        "y": 4,
+        "w": 28,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 28
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_eng": {
+      "frame": {
+        "x": 1292,
+        "y": 181,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_esp": {
+      "frame": {
+        "x": 1292,
+        "y": 358,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_fra": {
+      "frame": {
+        "x": 1292,
+        "y": 535,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_ger": {
+      "frame": {
+        "x": 1292,
+        "y": 712,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_ita": {
+      "frame": {
+        "x": 1292,
+        "y": 889,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_jpn": {
+      "frame": {
+        "x": 1292,
+        "y": 1066,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_kor": {
+      "frame": {
+        "x": 1292,
+        "y": 1243,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_latam": {
+      "frame": {
+        "x": 4,
+        "y": 1420,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_pol": {
+      "frame": {
+        "x": 581,
+        "y": 1292,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_por": {
+      "frame": {
+        "x": 4,
+        "y": 1597,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "logo_tur": {
+      "frame": {
+        "x": 4,
+        "y": 1774,
+        "w": 569,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 569,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 569,
+        "h": 169
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "loader.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1971,
+      "h": 1947
+    },
+    "scale": 0.5055292259083728
+  }
+}

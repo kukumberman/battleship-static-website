@@ -1,0 +1,255 @@
+{
+  "frames": {
+    "bs_ship_carrier_default_vertical_01_outline": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 128,
+        "h": 481
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 481
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 481
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_battleship_default_vertical_01_outline": {
+      "frame": {
+        "x": 4,
+        "y": 493,
+        "w": 102,
+        "h": 378
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 378
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 378
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_submarine_default_vertical_01_outline": {
+      "frame": {
+        "x": 4,
+        "y": 879,
+        "w": 95,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_cruiser_default_vertical_01_outline": {
+      "frame": {
+        "x": 4,
+        "y": 1188,
+        "w": 102,
+        "h": 292
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 292
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 292
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_destroyer_default_vertical_01_outline": {
+      "frame": {
+        "x": 107,
+        "y": 879,
+        "w": 91,
+        "h": 202
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 202
+      },
+      "sourceSize": {
+        "w": 91,
+        "h": 202
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_cruiser_default_horizontal_01_outline": {
+      "frame": {
+        "x": 114,
+        "y": 493,
+        "w": 287,
+        "h": 133
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 287,
+        "h": 133
+      },
+      "sourceSize": {
+        "w": 287,
+        "h": 133
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_battleship_default_horizontal_01_outline": {
+      "frame": {
+        "x": 114,
+        "y": 634,
+        "w": 378,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 378,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 378,
+        "h": 125
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_destroyer_default_horizontal_01_outline": {
+      "frame": {
+        "x": 409,
+        "y": 493,
+        "w": 201,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 201,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 201,
+        "h": 123
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_submarine_default_horizontal_01_outline": {
+      "frame": {
+        "x": 140,
+        "y": 4,
+        "w": 301,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 122
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bs_ship_carrier_default_horizontal_01_outline": {
+      "frame": {
+        "x": 140,
+        "y": 134,
+        "w": 481,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 481,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 481,
+        "h": 118
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "outline_ships_default_01.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 625,
+      "h": 1484
+    },
+    "scale": 1
+  }
+}

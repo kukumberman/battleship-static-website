@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "ui_info_box": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 384,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 61
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bg_radar_square": {
+      "frame": {
+        "x": 396,
+        "y": 4,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_weapon_cooldown_spinner": {
+      "frame": {
+        "x": 4,
+        "y": 73,
+        "w": 41,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 41,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 41,
+        "h": 43
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "weapon_info.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 622,
+      "h": 230
+    },
+    "scale": 0.5055292259083728
+  }
+}

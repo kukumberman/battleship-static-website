@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "ui_scroll_box_9slice": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 47,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 47,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 47,
+        "h": 25
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_scroll_divider_3slice": {
+      "frame": {
+        "x": 59,
+        "y": 4,
+        "w": 21,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 11
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_scroll_bar_3slice": {
+      "frame": {
+        "x": 88,
+        "y": 4,
+        "w": 15,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "scrollbox.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 107,
+      "h": 37
+    },
+    "scale": 0.5055292259083728
+  }
+}

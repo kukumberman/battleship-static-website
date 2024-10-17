@@ -1,0 +1,63 @@
+{
+  "frames": {
+    "fx_fireworks_particles": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 335,
+        "h": 345
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 335,
+        "h": 345
+      },
+      "sourceSize": {
+        "w": 335,
+        "h": 345
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_fireworks_splash": {
+      "frame": {
+        "x": 4,
+        "y": 357,
+        "w": 327,
+        "h": 325
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 325
+      },
+      "sourceSize": {
+        "w": 327,
+        "h": 325
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "fx_fireworks.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 343,
+      "h": 686
+    },
+    "scale": 0.5055292259083728
+  }
+}

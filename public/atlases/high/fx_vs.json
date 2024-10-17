@@ -1,0 +1,591 @@
+{
+  "frames": {
+    "fx_vs_electricsparks_01": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_02": {
+      "frame": {
+        "x": 4,
+        "y": 184,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_03": {
+      "frame": {
+        "x": 4,
+        "y": 364,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_04": {
+      "frame": {
+        "x": 4,
+        "y": 544,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_05": {
+      "frame": {
+        "x": 4,
+        "y": 724,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_06": {
+      "frame": {
+        "x": 4,
+        "y": 904,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_10": {
+      "frame": {
+        "x": 4,
+        "y": 1084,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_11": {
+      "frame": {
+        "x": 4,
+        "y": 1264,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_12": {
+      "frame": {
+        "x": 4,
+        "y": 1444,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_13": {
+      "frame": {
+        "x": 4,
+        "y": 1624,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_14": {
+      "frame": {
+        "x": 4,
+        "y": 1804,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_15": {
+      "frame": {
+        "x": 184,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_16": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_17": {
+      "frame": {
+        "x": 544,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_18": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_19": {
+      "frame": {
+        "x": 904,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_20": {
+      "frame": {
+        "x": 1084,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_21": {
+      "frame": {
+        "x": 1264,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_22": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_08": {
+      "frame": {
+        "x": 1624,
+        "y": 4,
+        "w": 115,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_v": {
+      "frame": {
+        "x": 1747,
+        "y": 4,
+        "w": 71,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 71,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 71,
+        "h": 109
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_s": {
+      "frame": {
+        "x": 1826,
+        "y": 4,
+        "w": 61,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 61,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 61,
+        "h": 104
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_07": {
+      "frame": {
+        "x": 4,
+        "y": 724,
+        "w": 172,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 172
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_vs_electricsparks_09": {
+      "frame": {
+        "x": 1624,
+        "y": 4,
+        "w": 115,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "fx_vs.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1891,
+      "h": 1980
+    },
+    "scale": 0.5055292259083728
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "skeleton": {
+    "hash": "8woWLEk/SjWJr2fOxbh96sHOezE",
+    "spine": "3.8.99",
+    "x": -904.5,
+    "y": -739.5,
+    "width": 1810,
+    "height": 1970
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "rank",
+      "parent": "root"
+    },
+    {
+      "name": "txt_rankup",
+      "parent": "rank"
+    },
+    {
+      "name": "rank_badge",
+      "parent": "rank",
+      "y": 245,
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "fx_rays",
+      "parent": "rank",
+      "y": 245
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_rays",
+      "bone": "fx_rays",
+      "attachment": "fx_rays"
+    },
+    {
+      "name": "rank_badge",
+      "bone": "rank_badge",
+      "attachment": "rank_badge_new"
+    },
+    {
+      "name": "txt_rank_badge",
+      "bone": "rank_badge",
+      "attachment": "temp_txt_rank_badge"
+    },
+    {
+      "name": "txt_rankup",
+      "bone": "txt_rankup",
+      "attachment": "temp_txt_rankup"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_rays": {
+          "fx_rays": {
+            "width": 813,
+            "height": 812
+          }
+        },
+        "txt_rank_badge": {
+          "temp_txt_rank_badge": {
+            "x": 0.5,
+            "width": 112,
+            "height": 146
+          }
+        },
+        "txt_rankup": {
+          "temp_txt_rankup": {
+            "width": 718,
+            "height": 130
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_01",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_01",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_01",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_02",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_02",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_02",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_03",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_03",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_03",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_04",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_04",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_04",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_05",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_05",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_05",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_06",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_06",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_06",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_07",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_07",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_07",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_08",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_08",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_08",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_09",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_09",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_09",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_10",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_10",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_10",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    },
+    {
+      "name": "rank_11",
+      "attachments": {
+        "rank_badge": {
+          "rank_badge": {
+            "name": "rank_icon_11",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 905,
+            "height": 985
+          },
+          "rank_badge_new": {
+            "name": "rank_icon_11",
+            "x": 0.25,
+            "y": 0.25,
+            "width": 905,
+            "height": 985
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "rankup": {}
+  },
+  "animations": {
+    "rankup_full": {
+      "slots": {
+        "fx_rays": {
+          "color": [
+            {
+              "time": 2.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3.3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rank_badge": {
+          "attachment": [
+            {
+              "name": "rank_badge"
+            },
+            {
+              "time": 0.9667,
+              "name": "rank_badge_new"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "rank_badge": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.625,
+              "c4": 0.5
+            },
+            {
+              "time": 0.1333,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 0.2333,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": 0.375,
+              "c2": 0.5,
+              "c3": 0.75
+            },
+            {
+              "time": 0.9667,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 1.1667,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.8333,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": 0.375,
+              "c2": 0.5,
+              "c3": 0.75
+            },
+            {
+              "time": 2.9333,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 3.1,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "txt_rankup": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5333,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.6333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5
+            },
+            {
+              "time": 1.6,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 1.7,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_rays": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "angle": 90
+            },
+            {
+              "time": 0.9667,
+              "angle": 31.76
+            },
+            {
+              "time": 1.3667
+            },
+            {
+              "time": 2.5,
+              "angle": -90
+            },
+            {
+              "time": 3.7,
+              "angle": 180
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9667,
+              "x": 1.219,
+              "y": 1.219
+            },
+            {
+              "time": 1,
+              "x": 1.524,
+              "y": 1.524
+            },
+            {
+              "time": 2.8,
+              "x": 1.355,
+              "y": 1.355
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.9667,
+          "name": "rankup"
+        }
+      ]
+    },
+    "rankup_intro": {
+      "slots": {
+        "rank_badge": {
+          "attachment": [
+            {
+              "name": "rank_badge"
+            },
+            {
+              "time": 0.9667,
+              "name": "rank_badge_new"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "rank_badge": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": 0.25,
+              "c3": 0.625,
+              "c4": 0.5
+            },
+            {
+              "time": 0.1333,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 0.2333,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": 0.375,
+              "c2": 0.5,
+              "c3": 0.75
+            },
+            {
+              "time": 0.9667,
+              "x": 0.7,
+              "y": 0.7
+            }
+          ]
+        },
+        "txt_rankup": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.5333,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.6333
+            }
+          ]
+        },
+        "fx_rays": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "angle": 90
+            },
+            {
+              "time": 0.9667,
+              "angle": 31.76
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.9667,
+              "x": 1.219,
+              "y": 1.219
+            }
+          ]
+        }
+      }
+    },
+    "rankup_outro": {
+      "slots": {
+        "fx_rays": {
+          "color": [
+            {
+              "time": 1.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rank_badge": {
+          "attachment": [
+            {
+              "name": "rank_badge_new"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "rank_badge": {
+          "scale": [
+            {
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 0.2,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8667,
+              "x": 0.5,
+              "y": 0.5,
+              "curve": 0.375,
+              "c2": 0.5,
+              "c3": 0.75
+            },
+            {
+              "time": 1.9667,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 2.1333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "txt_rankup": {
+          "scale": [
+            {
+              "time": 0.5333
+            },
+            {
+              "time": 0.6333,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.7333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_rays": {
+          "rotate": [
+            {
+              "angle": 31.76
+            },
+            {
+              "time": 0.4
+            },
+            {
+              "time": 1.5333,
+              "angle": -90
+            },
+            {
+              "time": 2.7333,
+              "angle": 180
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.219,
+              "y": 1.219
+            },
+            {
+              "time": 0.0333,
+              "x": 1.524,
+              "y": 1.524
+            },
+            {
+              "time": 1.8333,
+              "x": 1.355,
+              "y": 1.355
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "rankup"
+        }
+      ]
+    }
+  }
+}

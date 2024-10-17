@@ -1,0 +1,279 @@
+{
+  "frames": {
+    "temp_txt_youwin": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 551,
+        "h": 185
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 551,
+        "h": 185
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 185
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_down_hoorah": {
+      "frame": {
+        "x": 563,
+        "y": 4,
+        "w": 269,
+        "h": 202
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 269,
+        "h": 202
+      },
+      "sourceSize": {
+        "w": 269,
+        "h": 202
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_middle_hoorah": {
+      "frame": {
+        "x": 4,
+        "y": 197,
+        "w": 269,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 269,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 269,
+        "h": 184
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_left_hoorah": {
+      "frame": {
+        "x": 281,
+        "y": 197,
+        "w": 231,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 231,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 231,
+        "h": 121
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_smoke_blue_hoorah": {
+      "frame": {
+        "x": 840,
+        "y": 4,
+        "w": 137,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 137,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 137,
+        "h": 152
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_smoke_red_hoorah": {
+      "frame": {
+        "x": 985,
+        "y": 4,
+        "w": 137,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 137,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 137,
+        "h": 152
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_smoke_white_hoorah": {
+      "frame": {
+        "x": 1130,
+        "y": 4,
+        "w": 137,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 137,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 137,
+        "h": 152
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_trail_blue_hoorah": {
+      "frame": {
+        "x": 1275,
+        "y": 4,
+        "w": 62,
+        "h": 356
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 356
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 356
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_trail_red_hoorah": {
+      "frame": {
+        "x": 840,
+        "y": 164,
+        "w": 62,
+        "h": 356
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 356
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 356
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "jet_trail_white_hoorah": {
+      "frame": {
+        "x": 520,
+        "y": 214,
+        "w": 62,
+        "h": 356
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 356
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 356
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_star_victory": {
+      "frame": {
+        "x": 281,
+        "y": 368,
+        "w": 58,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 56
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "screen_victory.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1341,
+      "h": 574
+    },
+    "scale": 0.5055292259083728
+  }
+}

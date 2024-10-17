@@ -1,0 +1,159 @@
+{
+  "frames": {
+    "ui_weapons_panel": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 567,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 567,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 567,
+        "h": 240
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bg_weapon_locked": {
+      "frame": {
+        "x": 579,
+        "y": 4,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_weapon_container": {
+      "frame": {
+        "x": 747,
+        "y": 4,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_weapon_container_selected": {
+      "frame": {
+        "x": 915,
+        "y": 4,
+        "w": 160,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 204
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_popout_weapon_9slice": {
+      "frame": {
+        "x": 1083,
+        "y": 4,
+        "w": 46,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 46
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "bg_gradient_blue": {
+      "frame": {
+        "x": 1137,
+        "y": 4,
+        "w": 1,
+        "h": 299
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 299
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 299
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "weapon_selection.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1142,
+      "h": 307
+    },
+    "scale": 0.5055292259083728
+  }
+}

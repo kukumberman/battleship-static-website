@@ -1,0 +1,111 @@
+{
+  "frames": {
+    "volcano_island_side_02": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 54,
+        "h": 553
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 553
+      },
+      "sourceSize": {
+        "w": 54,
+        "h": 553
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "volcano_island_side_03": {
+      "frame": {
+        "x": 4,
+        "y": 565,
+        "w": 49,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 259
+      },
+      "sourceSize": {
+        "w": 49,
+        "h": 259
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "volcano_island_side_04": {
+      "frame": {
+        "x": 4,
+        "y": 832,
+        "w": 49,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 49,
+        "h": 194
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "volcano_island_side_01": {
+      "frame": {
+        "x": 4,
+        "y": 1034,
+        "w": 43,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 43,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 43,
+        "h": 157
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "league_volcano.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 62,
+      "h": 1195
+    },
+    "scale": 0.5055292259083728
+  }
+}

@@ -1,0 +1,2294 @@
+{
+  "skeleton": {
+    "hash": "2/dDd1jRJiUvKDsiGOgsxUl3Mxk",
+    "spine": "3.8.99",
+    "x": -16.46,
+    "y": -658.8,
+    "width": 1752.68,
+    "height": 1329
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "fx_impact_flash",
+      "parent": "root",
+      "x": 1379.79,
+      "y": -6.16
+    },
+    {
+      "name": "fx_impact_ring",
+      "parent": "root",
+      "x": 1386.51,
+      "y": -16.24
+    },
+    {
+      "name": "fx_vs_bg",
+      "parent": "root",
+      "x": 1017.54,
+      "y": 5.2
+    },
+    {
+      "name": "fx_vs_v",
+      "parent": "fx_vs_bg",
+      "x": -34.4,
+      "y": 34.4
+    },
+    {
+      "name": "fx_vs_s",
+      "parent": "fx_vs_bg",
+      "x": 13.76,
+      "y": 10.32
+    },
+    {
+      "name": "fx_vs_rays",
+      "parent": "fx_vs_bg",
+      "x": -0.04
+    },
+    {
+      "name": "fx_impact_stripe",
+      "parent": "root"
+    },
+    {
+      "name": "fx_impact_stripe_right",
+      "parent": "fx_impact_stripe",
+      "rotation": 75,
+      "x": 1614.99,
+      "y": -106.96
+    },
+    {
+      "name": "fx_impact_stripe_left",
+      "parent": "fx_impact_stripe",
+      "rotation": 75,
+      "x": 1614.99,
+      "y": -106.96
+    },
+    {
+      "name": "fx_vs_electricsparks",
+      "parent": "fx_vs_bg",
+      "x": -0.94,
+      "y": 0.41
+    },
+    {
+      "name": "sparks_intro",
+      "parent": "root"
+    },
+    {
+      "name": "fx_impact_flash13",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash14",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash15",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash16",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash17",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash18",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash19",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash20",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash21",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash22",
+      "parent": "sparks_intro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "sparks_outro",
+      "parent": "root"
+    },
+    {
+      "name": "fx_impact_flash23",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash24",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash25",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash26",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash27",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash28",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash29",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash30",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash31",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    },
+    {
+      "name": "fx_impact_flash32",
+      "parent": "sparks_outro",
+      "x": 2.2,
+      "y": 5.81,
+      "scaleX": 0.1964,
+      "scaleY": 0.1964
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_vs_rays",
+      "bone": "fx_vs_rays",
+      "attachment": "fx_vs_rays",
+      "blend": "additive"
+    },
+    {
+      "name": "fx_impact_flash13",
+      "bone": "fx_impact_flash13",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash23",
+      "bone": "fx_impact_flash23",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash14",
+      "bone": "fx_impact_flash14",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash24",
+      "bone": "fx_impact_flash24",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash15",
+      "bone": "fx_impact_flash15",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash25",
+      "bone": "fx_impact_flash25",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash16",
+      "bone": "fx_impact_flash16",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash26",
+      "bone": "fx_impact_flash26",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash17",
+      "bone": "fx_impact_flash17",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash27",
+      "bone": "fx_impact_flash27",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash18",
+      "bone": "fx_impact_flash18",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash28",
+      "bone": "fx_impact_flash28",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash19",
+      "bone": "fx_impact_flash19",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash29",
+      "bone": "fx_impact_flash29",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash20",
+      "bone": "fx_impact_flash20",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash30",
+      "bone": "fx_impact_flash30",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash21",
+      "bone": "fx_impact_flash21",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash31",
+      "bone": "fx_impact_flash31",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash22",
+      "bone": "fx_impact_flash22",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_flash32",
+      "bone": "fx_impact_flash32",
+      "attachment": "fx_particle_pop"
+    },
+    {
+      "name": "fx_impact_ring",
+      "bone": "fx_impact_ring",
+      "attachment": "fx_impact_ring",
+      "blend": "additive"
+    },
+    {
+      "name": "fx_impact_stripe_right",
+      "bone": "fx_impact_stripe_right",
+      "attachment": "fx_impact_stripe",
+      "blend": "additive"
+    },
+    {
+      "name": "fx_impact_stripe_left",
+      "bone": "fx_impact_stripe_left",
+      "attachment": "fx_impact_stripe",
+      "blend": "additive"
+    },
+    {
+      "name": "fx_impact_flash",
+      "bone": "fx_impact_flash",
+      "attachment": "fx_impact_flash_yellow",
+      "blend": "additive"
+    },
+    {
+      "name": "fx_vs_bg",
+      "bone": "fx_vs_bg",
+      "attachment": "fx_vs_bg"
+    },
+    {
+      "name": "fx_vs_v",
+      "bone": "fx_vs_v",
+      "attachment": "fx_vs_v"
+    },
+    {
+      "name": "fx_vs_s",
+      "bone": "fx_vs_s",
+      "attachment": "fx_vs_s"
+    },
+    {
+      "name": "fx_vs_electricsparks",
+      "bone": "fx_vs_electricsparks",
+      "attachment": "fx_vs_electricsparks_22"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_impact_flash": {
+          "fx_impact_flash_yellow": {
+            "x": 0.5,
+            "width": 413,
+            "height": 412
+          }
+        },
+        "fx_impact_flash13": {
+          "fx_particle_pop": {
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash14": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash15": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash16": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash17": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash18": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash19": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash20": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash21": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash22": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash23": {
+          "fx_particle_pop": {
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash24": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash25": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash26": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash27": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash28": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash29": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash30": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash31": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_flash32": {
+          "fx_particle_pop": {
+            "x": 0.5,
+            "width": 190,
+            "height": 190
+          }
+        },
+        "fx_impact_ring": {
+          "fx_impact_ring": {
+            "width": 378,
+            "height": 378
+          }
+        },
+        "fx_impact_stripe_left": {
+          "fx_impact_stripe": {
+            "x": 0.5,
+            "y": 97.94,
+            "width": 133,
+            "height": 411
+          }
+        },
+        "fx_impact_stripe_right": {
+          "fx_impact_stripe": {
+            "x": 0.5,
+            "y": 97.94,
+            "width": 133,
+            "height": 411
+          }
+        },
+        "fx_vs_bg": {
+          "fx_vs_bg": {
+            "width": 306,
+            "height": 306
+          }
+        },
+        "fx_vs_electricsparks": {
+          "fx_vs_electricsparks_01": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_02": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_03": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_04": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_05": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_06": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_07": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_08": {
+            "width": 228,
+            "height": 228
+          },
+          "fx_vs_electricsparks_09": {
+            "width": 228,
+            "height": 228
+          },
+          "fx_vs_electricsparks_10": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_11": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_12": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_13": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_14": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_15": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_16": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_17": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_18": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_19": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_20": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_21": {
+            "width": 340,
+            "height": 340
+          },
+          "fx_vs_electricsparks_22": {
+            "width": 340,
+            "height": 340
+          }
+        },
+        "fx_vs_rays": {
+          "fx_vs_rays": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 1329,
+            "height": 1329
+          }
+        },
+        "fx_vs_s": {
+          "fx_vs_s": {
+            "width": 120,
+            "height": 204
+          }
+        },
+        "fx_vs_v": {
+          "fx_vs_v": {
+            "width": 140,
+            "height": 214
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "panel_in": {},
+    "player_cards_in": {},
+    "player_cards_out": {},
+    "ships_start": {},
+    "txt_yourturn": {},
+    "weapon_cards_in": {}
+  },
+  "animations": {
+    "fx_vs": {
+      "slots": {
+        "fx_impact_flash": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash13": {
+          "color": [
+            {
+              "time": 4.9,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash14": {
+          "color": [
+            {
+              "time": 4.9,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.8667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash15": {
+          "color": [
+            {
+              "time": 4.9,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash16": {
+          "color": [
+            {
+              "time": 4.9,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.7,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash17": {
+          "color": [
+            {
+              "time": 4.9,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash23": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash24": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.7,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash25": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash26": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_flash27": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_ring": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_stripe_left": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_stripe_right": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_vs_bg": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 4.4667,
+              "name": null
+            }
+          ]
+        },
+        "fx_vs_electricsparks": {
+          "color": [
+            {
+              "time": 2.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3.5333,
+              "color": "ffffff73"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "fx_vs_electricsparks_01"
+            },
+            {
+              "time": 0.4,
+              "name": "fx_vs_electricsparks_02"
+            },
+            {
+              "time": 0.4667,
+              "name": "fx_vs_electricsparks_04"
+            },
+            {
+              "time": 0.5333,
+              "name": "fx_vs_electricsparks_03"
+            },
+            {
+              "time": 0.6,
+              "name": "fx_vs_electricsparks_04"
+            },
+            {
+              "time": 0.6667,
+              "name": "fx_vs_electricsparks_05"
+            },
+            {
+              "time": 0.7333,
+              "name": "fx_vs_electricsparks_06"
+            },
+            {
+              "time": 0.8,
+              "name": "fx_vs_electricsparks_07"
+            },
+            {
+              "time": 0.8667,
+              "name": "fx_vs_electricsparks_08"
+            },
+            {
+              "time": 0.9333,
+              "name": "fx_vs_electricsparks_09"
+            },
+            {
+              "time": 1,
+              "name": "fx_vs_electricsparks_10"
+            },
+            {
+              "time": 1.0667,
+              "name": "fx_vs_electricsparks_11"
+            },
+            {
+              "time": 1.1333,
+              "name": "fx_vs_electricsparks_12"
+            },
+            {
+              "time": 1.2,
+              "name": "fx_vs_electricsparks_13"
+            },
+            {
+              "time": 1.2667,
+              "name": "fx_vs_electricsparks_14"
+            },
+            {
+              "time": 1.3333,
+              "name": "fx_vs_electricsparks_15"
+            },
+            {
+              "time": 1.4,
+              "name": "fx_vs_electricsparks_16"
+            },
+            {
+              "time": 1.4667,
+              "name": "fx_vs_electricsparks_17"
+            },
+            {
+              "time": 1.5333,
+              "name": "fx_vs_electricsparks_18"
+            },
+            {
+              "time": 1.6,
+              "name": "fx_vs_electricsparks_19"
+            },
+            {
+              "time": 1.6667,
+              "name": "fx_vs_electricsparks_20"
+            },
+            {
+              "time": 1.7333,
+              "name": "fx_vs_electricsparks_21"
+            },
+            {
+              "time": 1.8,
+              "name": "fx_vs_electricsparks_22"
+            },
+            {
+              "time": 1.8667,
+              "name": "fx_vs_electricsparks_01"
+            },
+            {
+              "time": 1.9333,
+              "name": "fx_vs_electricsparks_02"
+            },
+            {
+              "time": 2,
+              "name": "fx_vs_electricsparks_04"
+            },
+            {
+              "time": 2.0667,
+              "name": "fx_vs_electricsparks_03"
+            },
+            {
+              "time": 2.1333,
+              "name": "fx_vs_electricsparks_04"
+            },
+            {
+              "time": 2.2,
+              "name": "fx_vs_electricsparks_05"
+            },
+            {
+              "time": 2.2667,
+              "name": "fx_vs_electricsparks_06"
+            },
+            {
+              "time": 2.3333,
+              "name": "fx_vs_electricsparks_07"
+            },
+            {
+              "time": 2.4,
+              "name": "fx_vs_electricsparks_08"
+            },
+            {
+              "time": 2.4667,
+              "name": "fx_vs_electricsparks_09"
+            },
+            {
+              "time": 2.5333,
+              "name": "fx_vs_electricsparks_10"
+            },
+            {
+              "time": 2.6,
+              "name": "fx_vs_electricsparks_11"
+            },
+            {
+              "time": 2.6667,
+              "name": "fx_vs_electricsparks_12"
+            },
+            {
+              "time": 2.7333,
+              "name": "fx_vs_electricsparks_13"
+            },
+            {
+              "time": 2.8,
+              "name": "fx_vs_electricsparks_14"
+            },
+            {
+              "time": 2.8667,
+              "name": "fx_vs_electricsparks_15"
+            },
+            {
+              "time": 2.9333,
+              "name": "fx_vs_electricsparks_16"
+            },
+            {
+              "time": 3,
+              "name": "fx_vs_electricsparks_17"
+            },
+            {
+              "time": 3.0667,
+              "name": "fx_vs_electricsparks_18"
+            },
+            {
+              "time": 3.1333,
+              "name": "fx_vs_electricsparks_19"
+            },
+            {
+              "time": 3.2,
+              "name": "fx_vs_electricsparks_20"
+            },
+            {
+              "time": 3.2667,
+              "name": "fx_vs_electricsparks_21"
+            },
+            {
+              "time": 3.3333,
+              "name": "fx_vs_electricsparks_22"
+            },
+            {
+              "time": 3.4,
+              "name": null
+            }
+          ]
+        },
+        "fx_vs_rays": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.0333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_vs_s": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 4.4667,
+              "name": null
+            }
+          ]
+        },
+        "fx_vs_v": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 4.4667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "fx_impact_flash": {
+          "translate": [
+            {
+              "x": -1379.79,
+              "y": 6.16
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2333,
+              "x": 2.424,
+              "y": 2.424
+            },
+            {
+              "time": 0.7,
+              "x": 4,
+              "y": 4
+            }
+          ]
+        },
+        "fx_impact_ring": {
+          "translate": [
+            {
+              "x": -1386.51,
+              "y": 16.24
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2333,
+              "x": 1.536,
+              "y": 1.536
+            },
+            {
+              "time": 1.4,
+              "x": 3.44,
+              "y": 3.44
+            }
+          ]
+        },
+        "fx_vs_bg": {
+          "translate": [
+            {
+              "x": -1017.54
+            }
+          ],
+          "scale": [
+            {
+              "time": 4.3667
+            },
+            {
+              "time": 4.4333,
+              "x": 2.427,
+              "y": 0.047
+            }
+          ]
+        },
+        "fx_vs_v": {
+          "translate": [
+            {
+              "x": 26.98,
+              "y": 153.43,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "x": 26.98,
+              "y": 153.43
+            },
+            {
+              "time": 0.2,
+              "x": -21.82,
+              "y": -62.77,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2667,
+              "x": -2.65,
+              "y": 8.53,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.3333,
+              "x": -6.42
+            },
+            {
+              "time": 4.3667,
+              "x": 6.42
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.402,
+              "y": 1.402
+            },
+            {
+              "time": 4.3667
+            },
+            {
+              "time": 4.4333,
+              "x": 2.427,
+              "y": 0.047
+            }
+          ]
+        },
+        "fx_vs_s": {
+          "translate": [
+            {
+              "x": -48.07,
+              "y": -217.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "x": -48.07,
+              "y": -217.55
+            },
+            {
+              "time": 0.2,
+              "x": 42.48,
+              "y": 48.47,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2667,
+              "x": 8.57,
+              "y": -31.33,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.3333,
+              "x": 16.05
+            },
+            {
+              "time": 4.3667,
+              "x": 9.63
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.402,
+              "y": 1.402
+            },
+            {
+              "time": 4.3667
+            },
+            {
+              "time": 4.4333,
+              "x": 2.427,
+              "y": 0.047
+            }
+          ]
+        },
+        "fx_vs_rays": {
+          "rotate": [
+            {
+              "time": 0.2667
+            },
+            {
+              "time": 4.3667,
+              "angle": -90
+            }
+          ]
+        },
+        "fx_impact_stripe_right": {
+          "rotate": [
+            {
+              "angle": -165
+            }
+          ],
+          "translate": [
+            {
+              "x": -1614.99,
+              "y": 106.96,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": -1614.99,
+              "y": 106.96
+            },
+            {
+              "time": 0.4333,
+              "x": -799.14,
+              "y": 106.96
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 0
+            },
+            {
+              "time": 0.1667,
+              "x": 3.531,
+              "y": 2.855
+            },
+            {
+              "time": 0.2333,
+              "x": 1.314,
+              "y": 3.573
+            }
+          ]
+        },
+        "fx_impact_stripe_left": {
+          "rotate": [
+            {
+              "angle": 15
+            }
+          ],
+          "translate": [
+            {
+              "x": -1614.99,
+              "y": 106.96,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": -1614.99,
+              "y": 106.96
+            },
+            {
+              "time": 0.4333,
+              "x": -2430.84,
+              "y": 106.96
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 0
+            },
+            {
+              "time": 0.1667,
+              "x": 3.535,
+              "y": 2.872
+            },
+            {
+              "time": 0.2333,
+              "x": 1.314,
+              "y": 3.573
+            }
+          ]
+        },
+        "fx_vs_electricsparks": {
+          "scale": [
+            {
+              "x": 1.471,
+              "y": 1.471,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8333,
+              "x": 1.471,
+              "y": 1.471
+            },
+            {
+              "time": 1.8667,
+              "x": -1.471,
+              "y": -1.471
+            }
+          ]
+        },
+        "fx_impact_flash13": {
+          "translate": [
+            {},
+            {
+              "time": 4.3333,
+              "x": -1.2,
+              "y": -4.81
+            },
+            {
+              "time": 4.4333,
+              "x": 132.18
+            },
+            {
+              "time": 5.3667,
+              "x": 308.43
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.7,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.3667,
+              "x": 0.118,
+              "y": 0.118
+            }
+          ]
+        },
+        "fx_impact_flash14": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": 180.88,
+              "y": 44.06
+            },
+            {
+              "time": 5.8667,
+              "x": 322.34,
+              "y": 17.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.7,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.8667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash15": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": 166.97,
+              "y": -60.29
+            },
+            {
+              "time": 5.3667,
+              "x": 258.19,
+              "y": -68.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.3667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash16": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": 111.31,
+              "y": -32.47
+            },
+            {
+              "time": 5.7,
+              "x": 320.02,
+              "y": -46.38
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.7,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash17": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": 224.94,
+              "y": -11.6
+            },
+            {
+              "time": 5.5333,
+              "x": 382.63,
+              "y": -4.64
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.5333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash18": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": -141.46,
+              "y": 18.55
+            },
+            {
+              "time": 5.3667,
+              "x": -358.71,
+              "y": 16.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.3667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash19": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": -164.65,
+              "y": -30.15
+            },
+            {
+              "time": 5.5333,
+              "x": -472.52,
+              "y": -2.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.5333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash20": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": -104.36,
+              "y": -11.6
+            },
+            {
+              "time": 5.3667,
+              "x": -309.81,
+              "y": -24.37
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.3667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash21": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": -190.16,
+              "y": 38.85
+            },
+            {
+              "time": 5.2,
+              "x": -362.91,
+              "y": 20.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash22": {
+          "translate": [
+            {
+              "time": 4.3333
+            },
+            {
+              "time": 4.4333,
+              "x": -229.29,
+              "y": -33.7
+            },
+            {
+              "time": 5.2333,
+              "x": -420.61,
+              "y": -34.28
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 4.3333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 4.4333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 5.2333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash23": {
+          "translate": [
+            {},
+            {
+              "time": 0.1667,
+              "x": -1.2,
+              "y": -4.81
+            },
+            {
+              "time": 0.2667,
+              "x": 132.18
+            },
+            {
+              "time": 1.2,
+              "x": 308.43
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.2,
+              "x": 0.118,
+              "y": 0.118
+            }
+          ]
+        },
+        "fx_impact_flash24": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": 180.88,
+              "y": 44.06
+            },
+            {
+              "time": 1.7,
+              "x": 322.34,
+              "y": 17.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.7,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash25": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": 166.97,
+              "y": -60.29
+            },
+            {
+              "time": 1.2,
+              "x": 258.19,
+              "y": -68.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash26": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": 111.31,
+              "y": -32.47
+            },
+            {
+              "time": 1.5333,
+              "x": 320.02,
+              "y": -46.38
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.5333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash27": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": 224.94,
+              "y": -11.6
+            },
+            {
+              "time": 1.3667,
+              "x": 382.63,
+              "y": -4.64
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.3667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash28": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": -141.46,
+              "y": 18.55
+            },
+            {
+              "time": 1.2,
+              "x": -358.71,
+              "y": 16.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash29": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": -164.65,
+              "y": -30.15
+            },
+            {
+              "time": 1.3667,
+              "x": -472.52,
+              "y": -2.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.3667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash30": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": -104.36,
+              "y": -11.6
+            },
+            {
+              "time": 1.2,
+              "x": -309.81,
+              "y": -24.37
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash31": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": -190.16,
+              "y": 38.85
+            },
+            {
+              "time": 1.0333,
+              "x": -362.91,
+              "y": 20.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.0333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "fx_impact_flash32": {
+          "translate": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.2667,
+              "x": -229.29,
+              "y": -33.7
+            },
+            {
+              "time": 1.0667,
+              "x": -420.61,
+              "y": -34.28
+            }
+          ],
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 5.091,
+              "y": 5.091
+            },
+            {
+              "time": 1.0667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "player_cards_in"
+        },
+        {
+          "time": 0.4,
+          "name": "weapon_cards_in"
+        },
+        {
+          "time": 1.7667,
+          "name": "ships_start"
+        },
+        {
+          "time": 4.2,
+          "name": "player_cards_out"
+        },
+        {
+          "time": 5.2,
+          "name": "panel_in"
+        },
+        {
+          "time": 5.5333,
+          "name": "txt_yourturn"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "Hand_shadow": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 105,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 105,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Hand_01": {
+      "frame": {
+        "x": 4,
+        "y": 140,
+        "w": 101,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 101,
+        "h": 126
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "circle": {
+      "frame": {
+        "x": 4,
+        "y": 274,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "onboarding_hand.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 113,
+      "h": 348
+    },
+    "scale": 0.5055292259083728
+  }
+}

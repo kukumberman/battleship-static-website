@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "super_island_side_02": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 81,
+        "h": 463
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 463
+      },
+      "sourceSize": {
+        "w": 81,
+        "h": 463
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "super_island_side_03": {
+      "frame": {
+        "x": 4,
+        "y": 475,
+        "w": 90,
+        "h": 416
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 416
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 416
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "super_island_side_01": {
+      "frame": {
+        "x": 93,
+        "y": 4,
+        "w": 95,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 392
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "league_super01.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 192,
+      "h": 895
+    },
+    "scale": 0.5055292259083728
+  }
+}

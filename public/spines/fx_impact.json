@@ -1,0 +1,341 @@
+{
+  "skeleton": {
+    "hash": "JBam0rdZgvtv53UaR7Lg9r6SDmM",
+    "spine": "3.8.99",
+    "x": -147.6,
+    "y": -149.62,
+    "width": 295.35,
+    "height": 297.84
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "fx_impact",
+      "parent": "root"
+    },
+    {
+      "name": "fx_impact_01",
+      "parent": "fx_impact"
+    },
+    {
+      "name": "fx_impact_02",
+      "parent": "fx_impact",
+      "rotation": -21.31
+    },
+    {
+      "name": "fx_impact_03",
+      "parent": "fx_impact",
+      "rotation": 166.94
+    },
+    {
+      "name": "fx_impact_04",
+      "parent": "fx_impact",
+      "rotation": 59.97
+    },
+    {
+      "name": "fx_impact_05",
+      "parent": "fx_impact",
+      "rotation": 98.64
+    },
+    {
+      "name": "fx_impact_06",
+      "parent": "fx_impact",
+      "rotation": -128.69
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_impact_01",
+      "bone": "fx_impact_01",
+      "attachment": "fx_impact"
+    },
+    {
+      "name": "fx_impact_02",
+      "bone": "fx_impact_02",
+      "attachment": "fx_impact"
+    },
+    {
+      "name": "fx_impact_03",
+      "bone": "fx_impact_03",
+      "attachment": "fx_impact"
+    },
+    {
+      "name": "fx_impact_04",
+      "bone": "fx_impact_04",
+      "attachment": "fx_impact"
+    },
+    {
+      "name": "fx_impact_05",
+      "bone": "fx_impact_05",
+      "attachment": "fx_impact"
+    },
+    {
+      "name": "fx_impact_06",
+      "bone": "fx_impact_06",
+      "attachment": "fx_impact"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_impact_01": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        },
+        "fx_impact_02": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        },
+        "fx_impact_03": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        },
+        "fx_impact_04": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        },
+        "fx_impact_05": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        },
+        "fx_impact_06": {
+          "fx_impact": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 219,
+            "height": 203
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "fx_impact": {
+      "slots": {
+        "fx_impact_01": {
+          "color": [
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_02": {
+          "color": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_03": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_04": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_05": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "fx_impact_06": {
+          "color": [
+            {
+              "time": 0.4333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "fx_impact_01": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.0667
+            },
+            {
+              "time": 0.3333,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        },
+        "fx_impact_02": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333
+            },
+            {
+              "time": 0.4,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        },
+        "fx_impact_03": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.2
+            },
+            {
+              "time": 0.4667,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        },
+        "fx_impact_04": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.3
+            },
+            {
+              "time": 0.5667,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        },
+        "fx_impact_05": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.3667
+            },
+            {
+              "time": 0.6333,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        },
+        "fx_impact_06": {
+          "scale": [
+            {
+              "x": 0,
+              "y": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.4333
+            },
+            {
+              "time": 0.7,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

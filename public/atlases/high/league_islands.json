@@ -1,0 +1,255 @@
+{
+  "frames": {
+    "super_league_island_01": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 416,
+        "h": 719
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 416,
+        "h": 719
+      },
+      "sourceSize": {
+        "w": 416,
+        "h": 719
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_06": {
+      "frame": {
+        "x": 4,
+        "y": 731,
+        "w": 436,
+        "h": 469
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 436,
+        "h": 469
+      },
+      "sourceSize": {
+        "w": 436,
+        "h": 469
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_03": {
+      "frame": {
+        "x": 428,
+        "y": 4,
+        "w": 422,
+        "h": 460
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 422,
+        "h": 460
+      },
+      "sourceSize": {
+        "w": 422,
+        "h": 460
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "temp_txt_leagueunlocked": {
+      "frame": {
+        "x": 428,
+        "y": 472,
+        "w": 242,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 242,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 242,
+        "h": 84
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_04": {
+      "frame": {
+        "x": 4,
+        "y": 1208,
+        "w": 382,
+        "h": 450
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 450
+      },
+      "sourceSize": {
+        "w": 382,
+        "h": 450
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_05": {
+      "frame": {
+        "x": 394,
+        "y": 1208,
+        "w": 443,
+        "h": 434
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 443,
+        "h": 434
+      },
+      "sourceSize": {
+        "w": 443,
+        "h": 434
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_01": {
+      "frame": {
+        "x": 448,
+        "y": 564,
+        "w": 399,
+        "h": 431
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 399,
+        "h": 431
+      },
+      "sourceSize": {
+        "w": 399,
+        "h": 431
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_07": {
+      "frame": {
+        "x": 845,
+        "y": 1003,
+        "w": 399,
+        "h": 431
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 399,
+        "h": 431
+      },
+      "sourceSize": {
+        "w": 399,
+        "h": 431
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_08": {
+      "frame": {
+        "x": 855,
+        "y": 472,
+        "w": 399,
+        "h": 431
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 399,
+        "h": 431
+      },
+      "sourceSize": {
+        "w": 399,
+        "h": 431
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "league_island_02": {
+      "frame": {
+        "x": 1252,
+        "y": 4,
+        "w": 464,
+        "h": 427
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 464,
+        "h": 427
+      },
+      "sourceSize": {
+        "w": 464,
+        "h": 427
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "league_islands.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1720,
+      "h": 1662
+    },
+    "scale": 0.5055292259083728
+  }
+}

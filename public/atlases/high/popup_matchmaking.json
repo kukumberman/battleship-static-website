@@ -1,0 +1,279 @@
+{
+  "frames": {
+    "fx_missile_red": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 75,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 75,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 75,
+        "h": 166
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_blue": {
+      "frame": {
+        "x": 4,
+        "y": 178,
+        "w": 50,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 166
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_01": {
+      "frame": {
+        "x": 4,
+        "y": 352,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_02": {
+      "frame": {
+        "x": 62,
+        "y": 178,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_03": {
+      "frame": {
+        "x": 87,
+        "y": 4,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_04": {
+      "frame": {
+        "x": 4,
+        "y": 466,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_05": {
+      "frame": {
+        "x": 4,
+        "y": 580,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_06": {
+      "frame": {
+        "x": 4,
+        "y": 694,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_07": {
+      "frame": {
+        "x": 4,
+        "y": 808,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_08": {
+      "frame": {
+        "x": 4,
+        "y": 922,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fx_missile_exhaust_09": {
+      "frame": {
+        "x": 4,
+        "y": 1036,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.4",
+    "image": "popup_matchmaking.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 147,
+      "h": 1146
+    },
+    "scale": 0.5055292259083728
+  }
+}
